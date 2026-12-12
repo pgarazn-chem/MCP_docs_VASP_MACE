@@ -1,6 +1,6 @@
-# `MCP_docs_VASP_MACE` — Accuracy-First FastMCP Server for VASP, MACE & ASE
+# `MCP_docs_VASP_MACE` — FastMCP Server for VASP, MACE & ASE 
 
-An authoritative Model Context Protocol (MCP) server built with [FastMCP](https://gofastmcp.com/) designed to eliminate LLM hallucinations when authoring, iterating, and validating **VASP (6.4–6.5)**, **Henkelman VTST Tools**, **VASPsol / VASPsol++**, **VASP on-the-fly MLFF**, **MACE**, and **ASE** simulation workflows.
+An authoritative Model Context Protocol (MCP) server built with [FastMCP](https://gofastmcp.com/) designed to minimize LLM hallucinations when authoring, iterating, and validating **VASP (6.4–6.5)**, **Henkelman VTST Tools**, **VASPsol / VASPsol++**, **VASP on-the-fly MLFF**, **MACE**, and **ASE** simulation workflows.
 
 ---
 

@@ -1,0 +1,16 @@
+[project]
+name = "mcp-docs-vasp-mace"
+version = "0.1.0"
+description = "Authoritative FastMCP server for VASP (6.4-6.5, VTST, VASPsol/VASPsol++, MLFF), MACE ML potentials, and ASE simulation workflows"
+readme = "README.md"
+requires-python = ">=3.11, <3.14"
+dependencies = [
+    "ase>=3.29.0",
+    "fastmcp>=0.1.0",
+    "packaging>=24.0",
+]
+
+[project.optional-dependencies]
+mace = [
+    "mace-torch>=0.3.10",
+]
